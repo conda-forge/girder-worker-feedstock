@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: girder-worker
-  version: "5.0.26"
+  version: "5.0.27"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/girder_worker-${{ version }}.tar.gz
-  sha256: 5528d303c5f39c0fd538c020bd912d917d00f1dd311ef19961fec440fd1330c1
+  sha256: 76aee3d1674acf767f9b9d0b5bd725ff602ceaf07f88195e1f91667d6e3f5c84
 
 build:
   number: 0
