@@ -42,7 +42,9 @@ tests:
       imports:
         - girder_worker
       pip_check: true
-      python_version: ${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Batch execution engine built on celery.
